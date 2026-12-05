@@ -5,7 +5,7 @@
 
 _Turning ideas into full-stack products — from pixel to production._
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-brijpatel.me-000000?style=flat&logo=vercel&logoColor=white)](https://brijpatel.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-brijpatel.vercel-000000?style=flat&logo=vercel&logoColor=white)](https://brijpatel.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Brij_Patel-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/brij-h-patel)
 [![Email](https://img.shields.io/badge/Email-brij2608@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:brij2608@gmail.com)
 
@@ -66,7 +66,7 @@ Postman · VS Code · MVC Architecture · RBAC · QR Code Integration
 
 ## Projects
 
-> 📂 Full showcase at **[brijpatel.me](https://brijpatel.vercel.app)**
+> 📂 Full showcase at **[brijpatel.vercel](https://brijpatel.vercel.app)**
 
 ---
 
@@ -218,7 +218,7 @@ Includes modern UI animations, dark mode toggle, and responsive design for a bet
 
 If you're building a product that needs solid full-stack or AI Integration — let's talk.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-brijpatel.me-000000?style=flat&logo=vercel&logoColor=white)](https://brijpatel.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-brijpatel.vercel-000000?style=flat&logo=vercel&logoColor=white)](https://brijpatel.vercel.app)
 [![Email](https://img.shields.io/badge/Email-brij2608@gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:brij2608@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Brij_Patel-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/brij-h-patel)
 
